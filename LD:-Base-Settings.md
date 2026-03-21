@@ -43,5 +43,3 @@ General settings for the look and speed of the dust particles.
 
 * [[Light Dust Home]]
 * [[LD: Color & Tinting]] (Next Section)
-
----
