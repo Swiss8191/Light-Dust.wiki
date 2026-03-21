@@ -2,8 +2,6 @@
 
 This page covers the fundamental visual and performance values for Light Dust, primarily located in `config/lightdust/main.toml`. 
 
-> You do not need to restart your game or server when tweaking the mod! The new values will automatically apply in-game within a few seconds after saving the changes.
-
 ## Spawning & Performance
 
 These values dictate where dust is allowed to spawn, how thick it can get, and how it is optimized.
