@@ -3,9 +3,8 @@
 ***
 
 ### [Light Dust](Light-Dust-Home)
-* [[LD: Spawning & Performance]]
+* [[LD: Base Settings]]
 * [[LD: Color & Tinting]]
-* [[LD: Visuals & Environment]]
 * [[LD: Interactions & Action Dust]]
 * [[LD: Handheld Lights & Thermal Updrafts]]
 * [[LD: Experimental Features]]
