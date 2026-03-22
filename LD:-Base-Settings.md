@@ -1,5 +1,3 @@
-# Base Settings
-
 This page covers the fundamental visual and performance values for Light Dust, primarily located in `config/lightdust/main.toml`. 
 
 ## Spawning & Performance
