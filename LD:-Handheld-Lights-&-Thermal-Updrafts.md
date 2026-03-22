@@ -12,8 +12,8 @@ The pseudo dynamic light system doesn't actually provide the light, **you still 
 
 * `enableHandheldLights` (Default: `false`): If true, items held in your hand will act as fake light sources, allowing dust to spawn and coloring the dust.
 * `handheldLightItems`: List of items/tags and their light properties.
-  * **Format:** `'modid:item_name=radius,#HEXCOLOR'` or `'#modid:tag=radius,#HEXCOLOR'`.
-  * **Note:** You can use item tags (by placing a `#` at the start of the mod ID) to apply the light to an entire group of items at once (e.g., `#minecraft:torches=14,#FFDB8A`).
+>**Format:** `'modid:item_name=radius,#HEXCOLOR'` or `'#modid:tag=radius,#HEXCOLOR'`.<br>
+>**Note:** You can use item tags (by placing a `#` at the start of the mod ID) to apply the light to an entire group of items at once (e.g., `#minecraft:torches=14,#FFDB8A`).
 
 ---
 
@@ -22,10 +22,10 @@ The pseudo dynamic light system doesn't actually provide the light, **you still 
 Heat sources will catch falling dust and push it back up into the air.
 
 * `heatBlocks`: List of blocks that emit heat, causing dust particles to swirl upwards in a thermal updraft.
-  * **Format:** `'modid:block_name=speed,reach,radius'`.
-    * **Speed:** How fast the dust is pushed upward.
-    * **Reach:** How many blocks high the updraft travels vertically above the heat source.
-    * **Radius:** How wide the updraft column is horizontally.
+>**Format:** `'modid:block_name=speed,reach,radius'`.<br>
+> * **Speed:** How fast the dust is pushed upward.<br>
+> * **Reach:** How many blocks high the updraft travels vertically above the heat source.<br>
+> * **Radius:** How wide the updraft column is horizontally.
 
 ---
 
