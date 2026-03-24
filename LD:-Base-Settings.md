@@ -37,6 +37,7 @@ General settings for the look and speed of the dust particles.
 * `windSpeedRain` (Default: `0.25`): Base wind speed modifier during rain.
 * `windSpeedThunder` (Default: `0.4`): Base wind speed modifier during thunderstorms.
 
+> Note: There is 2 advanced configs in the `lightdust/experimental.toml` file that are also related to wind, here is the link to the [page](https://github.com/Swiss8191/Light-Dust/wiki/LD%3A-Experimental-Features)
 ---
 
 ### Navigation
