@@ -4,8 +4,8 @@
 
 ### [Light Dust](Light-Dust-Home)
 * [[LD: Base Settings]]
-* [[LD: Color & Tinting]]
 * [[LD: Interactions & Action Dust]]
+* [[LD: Color & Tinting]]
 * [[LD: Handheld Lights & Thermal Updrafts]]
 * [[LD: Experimental Features]]
 
