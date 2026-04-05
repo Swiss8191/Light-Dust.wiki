@@ -22,7 +22,7 @@ The pseudo dynamic light system doesn't actually provide the light, **you still 
 Heat sources will catch falling dust and push it back up into the air.
 
 * `heatBlocks`: List of blocks that emit heat, causing dust particles to swirl upwards in a thermal updraft.
->**Format:** `'modid:block_name=speed,reach,radius'`.<br>
+**Format:** `'modid:block_name=speed,reach,radius'`.<br>
 > * **Speed:** How fast the dust is pushed upward.<br>
 > * **Reach:** How many blocks high the updraft travels vertically above the heat source.<br>
 > * **Radius:** How wide the updraft column is horizontally.
