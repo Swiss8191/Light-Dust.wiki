@@ -9,9 +9,9 @@ These values dictate where dust is allowed to spawn, how thick it can get, and h
 * `ambientRadius` (Default: `10`): How far away from the player (in blocks) dust will attempt to spawn.
 * `ambientHardCapRadius` (Default: `12`): The absolute max distance dust can exist. Any dust pushed or blown past this line is instantly deleted.
 * `ambientBlockCap` (Default: `12`): Max dust particles allowed per single block. Lower this if you are experiencing frame drops.
-* `enableMaxYLevel` (Default: `false`): If true, ambient dust will stop spawning above the maxYLevel. (False recommended to keep outdoor wind dust).
+* `enableMaxYLevel` (Default: `false`): If true, ambient dust will stop spawning above the `maxYLevel`. (False recommended to keep outdoor wind dust).
 * `maxYLevel` (Default: `60`): Maximum Y-level (height) where ambient dust is allowed to spawn. Set to ~60 to avoid surface houses.
-* `falloffDistance` (Default: `6`): Distance from the player where dust density starts to rapidly decrease.
+* `falloffDistance` (Default: `6`): Distance from the player where dust density starts to rapidly decrease (saves performance).
 * `falloffMultiplier` (Default: `0.3`): Multiplier applied to the max particle cap beyond the falloff distance.
 * `enableOcclusionCulling` (Default: `true`): Uses raytracing to prevent dust from spawning behind walls you can't see. Highly recommended for performance!
 
@@ -34,7 +34,7 @@ General settings for the look and speed of the dust particles.
 
 * `ambientDustOpacity` (Default: `0.22`): Base opacity for ambient dust. (Set this to `0.45` or higher if you use Shaders!).
 * `particleSize` (Default: `0.022`): Base visual size of the dust particles.
-* `particleLifetime` (Default: `200`): Base lifetime of the dust particles in ticks.
+* `particleLifetime` (Default: `200`): Base lifetime of the dust particles in ticks. (20 ticks = 1 second).
 * `enableDynamicBlockColors` (Default: `true`): If true, block-breaking dust and heavy landing dust will inherit the exact color of the block being interacted with.
 * `windSpeedClear` (Default: `0.25`): Base wind speed modifier during clear weather.
 * `windSpeedRain` (Default: `0.35`): Base wind speed modifier during rain.
