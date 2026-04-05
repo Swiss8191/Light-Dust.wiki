@@ -37,5 +37,5 @@ Because Minecraft treats many underground areas as the same biome above them, th
 ### Navigation
 
 * [[Light Dust Home]]
-* [[LD: Base Settings]] (Previous Section)
-* [[LD: Interactions & Action Dust]] (Next Section)
+* [[LD: Interactions & Action Dust]] (Previous Section)
+* [[LD: Handheld Lights & Thermal Updrafts]] (Next Section)
