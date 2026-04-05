@@ -1,5 +1,3 @@
----
-
 # Light Dust Documentation
 
 Light Dust is a lightweight client-side mod that adds floating dust to your world. Built with interactive physics, dust reacts to light, weather, and the exact biome you are exploring. Use the navigation links below to find specific configuration guides and technical details.
@@ -22,7 +20,7 @@ If you have any questions on how to do a specific thing or just a suggestion, fe
 
 ---
 
-### Global Links
+### Links
 
 * [Main Wiki Hub](https://github.com/Swiss8191/Light-Dust/wiki)
 
