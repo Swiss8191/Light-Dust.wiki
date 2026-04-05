@@ -55,5 +55,5 @@ Loud noises like TNT explosions or Warden sonic booms trigger a shockwave of dus
 ### Navigation
 
 * [[Light Dust Home]]
-* [[LD: Color & Tinting]] (Previous Section)
-* [[LD: Handheld Lights & Thermal Updrafts]] (Next Section)
+* [[LD: Base Settings]] (Previous Section)
+* [[LD: Color & Tinting]] (Next Section)
