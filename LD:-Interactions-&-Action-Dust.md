@@ -1,4 +1,3 @@
-
 # Interactions & Action Dust
 
 This page covers how dust reacts to the player, including block breaking dust spawns, dust 'ricochets', and heavy landing shockwaves. These values are located in `config/lightdust/main.toml`.
@@ -41,7 +40,7 @@ When you take fall damage (falling 3 or more blocks), a ring of action dust kick
 
 Loud noises like TNT explosions or Warden sonic booms trigger a shockwave of dust. This system creates an expanding wave that spawns debris dust from the ceiling and floor.
 
-* `caveTremorParticleCount` (Default: `90`): Controls the volume of falling dust. Note: This is a multiplier against the expanding wave circumference, not a hard particle cap.
+* `caveTremorParticleCount` (Default: `96`): Controls the volume of falling dust. Note: This is a multiplier against the expanding wave circumference, not a hard particle cap.
 * `tremorEpicenterMultiplier` (Default: `5.0`): Multiplies particle density at the epicenter (within 10% of the max radius).
 * `tremorFalloffExponent` (Default: `6.0`): Exponential falloff. Controls how fast the tremor loses intensity as it travels outward. A value of `6.0` means the center is incredibly violent, but it rapidly drops to a gentle dusting further away.
 * `tremorCeilingBias` (Default: `0.75`): The probability that dust drops from the ceiling instead of kicking up from the floor. (For example, `0.85` means 85% of particles simulate rocks falling from above).
