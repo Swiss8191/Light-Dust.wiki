@@ -29,15 +29,6 @@ By default, only the player interacts with and pushes dust around. You can enabl
 
 ---
 
-## Performance & LOD Systems
-
-These are built in experimental optimizations that manage how the mod handles high speed movement and complex environments.
-
-* **LOD & Movement Prediction:** When moving quickly (Sprinting or Elytra), the system dynamically shifts the spawn area into a forward facing hemisphere. This predicts your path and spawns dust directly into your line of sight to maintain high FPS.
-* **Occlusion Culling Update:** The ambient dust raytracing system is optimized with a strict hardware budget cap to prevent CPU bottlenecks. The system also automatically skips line-of-sight checks if both the player and the target block are outdoors.
-
----
-
 ### Navigation
 
 * [[Light Dust Home]]
