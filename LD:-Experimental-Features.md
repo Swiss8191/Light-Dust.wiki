@@ -17,6 +17,7 @@ By default, only the player interacts with and pushes dust around. You can enabl
 
 * `enableEntityDisturbance` (Default: `true`): If true, non-player entities (mobs, animals, and projectiles) will kick up and disturb dust as they move through it. 
 * `entityPushStrength` (Default: `0.05`): How strongly non-player entities push dust when moving through it.
+* `entityScanRate` (Default: `4`): How many ticks between each scan for entities (also affects the rate dust is pushed by mobs).
 
 > Note: The system is hard capped to only track the 6 closest moving entities. This is to ensure that mob farms and crowded areas do not cause significant lag.
 
