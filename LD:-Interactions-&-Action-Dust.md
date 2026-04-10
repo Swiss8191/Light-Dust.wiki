@@ -6,7 +6,7 @@ This page covers how dust reacts to the player, including block breaking dust sp
 
 * `playerInteractRadius` (Default: `4.0`): Radius squared for player interaction (slashing/moving). This dictates how far away dust will be pushed when you swing a weapon, raise a shield, or sprint past it.
 
-> Note: Dust interactions with non-player entities (mobs, arrows, thrown items) are controlled separately. You can find these settings in the `lightdust/experimental.toml` file. See the [[LD: Experimental Features](https://github.com/Swiss8191/Light-Dust/wiki/LD%3A-Experimental-Features)](https://github.com/Swiss8191/Light-Dust/wiki/LD%3A-Experimental-Features) page for more details.
+> Note: Dust interactions with non-player entities (mobs, arrows, thrown items) are controlled separately. You can find these settings in the `lightdust/experimental.toml` file. See the [LD: Experimental Features](https://github.com/Swiss8191/Light-Dust/wiki/LD%3A-Experimental-Features) page for more details.
 
 ---
 
