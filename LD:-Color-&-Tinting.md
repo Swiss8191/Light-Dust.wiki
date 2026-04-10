@@ -7,7 +7,7 @@ This page covers the color and environmental tinting values for Light Dust, loca
 
 These settings control how the dust reacts to nearby light emitting blocks.
 
-* `tintStrength` (Default: `0.45`): How strongly colored lights (like soul fire) tint the dust. `0.0` = no tint, `1.0` = full color.
+* `tintStrength` (Default: `0.75`): How strongly colored lights (like soul fire) tint the dust. `0.0` = no tint, `1.0` = full color (suggest higher values for HD dust ex: 0.75).
 * `customTints`: List of blocks and their hex colors for dust tinting.
 >  **Format:** `modid:block_name=#RRGGBB`<br>
 >  **Note:** The block must actually emit light for the tint to apply. Make sure to include the '#' before the hex code.
