@@ -31,9 +31,9 @@ These settings control the environmental conditions required for ambient dust to
 ## Visuals & Wind
 
 General settings for the look and speed of the dust particles.
-
-* `ambientDustOpacity` (Default: `0.22`): Base opacity for ambient dust. (Set this to `0.45` or higher if you use Shaders!).
-* `particleSize` (Default: `0.022`): Base visual size of the dust particles.
+* `useHdParticles` (Default: `true`): Toggle for the HD dust particles or use the legacy version. Note that if you use this you should lower the values for particle size and opacity slightly. (I suggest 0.016 and 0.18 respectively) 
+* `ambientDustOpacity` (Default: `0.18`): Base opacity for ambient dust. (Set this to `0.45` or higher if you use Shaders!).
+* `particleSize` (Default: `0.016`): Base visual size of the dust particles.
 * `particleLifetime` (Default: `200`): Base lifetime of the dust particles in ticks. (20 ticks = 1 second).
 * `enableDynamicBlockColors` (Default: `true`): If true, block-breaking dust and heavy landing dust will inherit the exact color of the block being interacted with.
 * `windSpeedClear` (Default: `0.25`): Base wind speed modifier during clear weather.
