@@ -27,7 +27,7 @@ These settings control the fast moving Action Dust that explodes outward when yo
 
 When you take fall damage (falling 3 or more blocks), a ring of action dust kicks up from the ground and pushes the surrounding ambient dust away. 
 
-* `heavyLandingMaxParticles` (Default: `96`): The absolute maximum number of dust particles that can spawn from a heavy landing.
+* `heavyLandingMaxParticles` (Default: `64`): The absolute maximum number of dust particles that can spawn from a heavy landing.
 * `heavyLandingParticleMultiplier` (Default: `12`): Multiplier for landing dust. The math is: *(Blocks fallen * Multiplier = Particles spawned)*.
 * `heavyLandingUpwardSpeed` (Default: `0.2`): Base upward speed for heavy landing action dust.
 * `heavyLandingOutwardSpeed` (Default: `0.12`): Base outward speed for heavy landing action dust.
