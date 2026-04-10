@@ -48,7 +48,8 @@ Loud noises like TNT explosions or Warden sonic booms trigger a shockwave of dus
 * `tremorWavefrontThickness` (Default: `6.0`): How thick (in blocks) the expanding ring of dust is. Higher numbers create a deeper 3D effect.
 * `tremorMaxGravity` (Default: `0.04`): Gravity applied to dust at the epicenter (makes center dust fall like heavy rocks).
 * `tremorMinGravity` (Default: `0.001`): Gravity applied to dust at the edge of the blast (makes distant dust float like mist).
-
+* `tremorRoofMultiplier` (Default: `0.4`): Multiplier for the gravity applied to dust falling from the ceiling.<br>
+* `tremorFloorMultiplier` (Default: `0.2`): Multiplier for the gravity applied to dust kicked up from the floor.
 ---
 
 ### Navigation
