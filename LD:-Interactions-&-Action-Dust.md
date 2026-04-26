@@ -1,55 +1,56 @@
 # Interactions & Action Dust
 
-This page covers how dust reacts to the player, including block breaking dust spawns, dust 'ricochets', and heavy landing shockwaves. These values are located in `config/lightdust/main.toml`.
+This page covers how dust reacts to the world and the player, including block-breaking debris, vacuum effects, and seismic tremors. These values are primarily located in `config/lightdust/main.toml`.
 
 ## Player Interaction
 
-* `playerInteractRadius` (Default: `4.0`): Radius squared for player interaction (slashing/moving). This dictates how far away dust will be pushed when you swing a weapon, raise a shield, or sprint past it.
+* **`playerInteractRadius` (Default: `4.0`)**: Radius squared for player physical interaction. This dictates how far away dust will be pushed when you swing a weapon, raise a shield, or sprint past it.
 
-> Note: Dust interactions with non-player entities (mobs, arrows, thrown items) are controlled separately. You can find these settings in the `lightdust/experimental.toml` file. See the [LD: Experimental Features](https://github.com/Swiss8191/Light-Dust/wiki/LD%3A-Experimental-Features) page for more details.
+> Note: Dust interactions with non-player entities (mobs, projectiles, and minecarts) are enabled by default but are controlled in the `lightdust/experimental.toml` file. See the [[LD: Experimental Features]] page for more details.
 
 ---
 
 ## Block Breaking (Action Dust)
 
-These settings control the fast moving Action Dust that explodes outward when you break a block, as well as the vacuum effect it creates. Action Dust is different from ambient dust.
+These settings control the fast-moving "Action Dust" that explodes outward when a block is broken, as well as the micro-vacuum effect created in its wake. Action Dust is physically distinct from ambient air dust.
 
-* `breakParticleCount` (Default: `12`): Number of dust particles spawned when a block is broken. Set this to `0` to completely disable block-breaking dust.
-* `breakParticleSpeed` (Default: `0.1`): How fast the dust shoots out from a broken block.
-* `actionDustGravity` (Default: `0.002`): How fast block-breaking dust falls downwards over time.
-* `actionDustBounce` (Default: `0.2`): How bouncy block-breaking dust is when hitting walls or ceilings. `0.0` means it will slide against walls, while `1.0` makes it extremely bouncy.
-* `breakVacuumRadius` (Default: `1.2`): When a block turns to air, it creates a momentary vacuum. This defines how far away (in blocks) ambient dust will be sucked toward the broken block.
-* `breakVacuumForce` (Default: `0.01`): How strong the dust is pulled toward the broken block.
+* **`breakParticleCount` (Default: `12`)**: Number of dust particles spawned when a block is broken. Set this to `0` to completely disable block-breaking debris.
+* **`breakParticleSpeed` (Default: `0.1`)**: How fast the debris shoots out from a broken block face.
+* **`actionDustGravity` (Default: `2.0`)**: Controls the weight of the debris. Higher numbers make the dust fall faster like gravel, while lower numbers let it float like wood shavings.
+* **`actionDustBounce` (Default: `0.2`)**: Controls bounciness when hitting surfaces. `0.0` means it will slide against walls, while `1.0` makes it extremely bouncy.
+* **`breakVacuumRadius` (Default: `1.2`)**: When a block turns to air, it creates a momentary vacuum. This defines how far away (in blocks) ambient dust will be sucked toward the empty space.
+* **`breakVacuumForce` (Default: `10.0`)**: The strength of the suction pull toward the broken block.
 
 ---
 
 ## Heavy Landings
 
-When you take fall damage (falling 3 or more blocks), a ring of action dust kicks up from the ground and pushes the surrounding ambient dust away. 
+When you take fall damage (falling 3 or more blocks), the impact kicks up a ring of action dust and creates a shockwave that displaces surrounding ambient particles.
 
-* `heavyLandingMaxParticles` (Default: `64`): The absolute maximum number of dust particles that can spawn from a heavy landing.
-* `heavyLandingParticleMultiplier` (Default: `12`): Multiplier for landing dust. The math is: *(Blocks fallen * Multiplier = Particles spawned)*.
-* `heavyLandingUpwardSpeed` (Default: `0.2`): Base upward speed for heavy landing action dust.
-* `heavyLandingOutwardSpeed` (Default: `0.12`): Base outward speed for heavy landing action dust.
-* `heavyLandingAmbientPush` (Default: `0.001`): How strongly a heavy landing pushes preexisting ambient dust away. (The shockwave force).
-* `heavyLandingAmbientRadius` (Default: `4.0`): The radius (in blocks) that ambient dust is pushed away from a heavy landing. (The shockwave size).
+* **`heavyLandingMaxParticles` (Default: `96`)**: The absolute maximum number of dust particles that can spawn from a single heavy landing.
+* **`heavyLandingParticleMultiplier` (Default: `12`)**: Multiplier for landing dust. The math is: *(Blocks fallen * Multiplier = Particles spawned)*.
+* **`heavyLandingUpwardSpeed` (Default: `0.2`)**: Base upward velocity for the kicked-up dust ring.
+* **`heavyLandingOutwardSpeed` (Default: `0.12`)**: Base outward expansion speed for the landing ring.
+* **`heavyLandingAmbientPush` (Default: `1.0`)**: The strength of the shockwave force that pushes preexisting ambient dust away from the landing site.
+* **`heavyLandingAmbientRadius` (Default: `4.0`)**: The maximum radius of the shockwave that displaces ambient dust.
 
 ---
 
 ## Explosions & Cave Tremors
 
-Loud noises like TNT explosions or Warden sonic booms trigger a shockwave of dust. This system creates an expanding wave that spawns debris dust from the ceiling and floor.
+Loud noises like TNT explosions or Warden sonic booms trigger a massive seismic shockwave. This system creates an expanding wave that shakes debris loose from the ceiling and kicks up dust from the floor.
 
-* `caveTremorParticleCount` (Default: `96`): Controls the volume of falling dust. Note: This is a multiplier against the expanding wave circumference, not a hard particle cap.
-* `tremorEpicenterMultiplier` (Default: `5.0`): Multiplies particle density at the epicenter (within 10% of the max radius).
-* `tremorFalloffExponent` (Default: `6.0`): Exponential falloff. Controls how fast the tremor loses intensity as it travels outward. A value of `6.0` means the center is incredibly violent, but it rapidly drops to a gentle dusting further away.
-* `tremorCeilingBias` (Default: `0.75`): The probability that dust drops from the ceiling instead of kicking up from the floor. (For example, `0.85` means 85% of particles simulate rocks falling from above).
-* `tremorFloorKickForce` (Default: `2.1`): Multiplier for the upward force applied to tremor dust that spawns on the ground.
-* `tremorWavefrontThickness` (Default: `6.0`): How thick (in blocks) the expanding ring of dust is. Higher numbers create a deeper 3D effect.
-* `tremorMaxGravity` (Default: `0.04`): Gravity applied to dust at the epicenter (makes center dust fall like heavy rocks).
-* `tremorMinGravity` (Default: `0.001`): Gravity applied to dust at the edge of the blast (makes distant dust float like mist).
-* `tremorRoofMultiplier` (Default: `0.4`): Multiplier for the gravity applied to dust falling from the ceiling.<br>
-* `tremorFloorMultiplier` (Default: `0.2`): Multiplier for the gravity applied to dust kicked up from the floor.
+* **`caveTremorParticleCount` (Default: `90`)**: Controls the volume of falling debris. Note: This is a multiplier against the expanding wave circumference rather than a hard cap.
+* **`tremorEpicenterMultiplier` (Default: `5.0`)**: Multiplies particle density at the blast epicenter (within 10% of the max radius).
+* **`tremorFalloffExponent` (Default: `6.0`)**: Controls how fast the tremor loses intensity as it travels outward. A value of `6.0` means the center is incredibly violent, but intensity drops to a gentle dusting at the edges.
+* **`tremorCeilingBias` (Default: `0.75`)**: The probability that dust drops from the ceiling instead of kicking up from the floor. `0.85` means 85% of particles simulate rocks falling from above.
+* **`tremorFloorKickForce` (Default: `2.1`)**: Multiplier for the upward force applied to tremor dust kicked up from the ground.
+* **`tremorWavefrontThickness` (Default: `6.0`)**: How thick (in blocks) the expanding ring of dust is. Higher numbers create a deeper 3D "wall" of debris.
+* **`tremorMaxGravity` (Default: `40.0`)**: Gravity applied to dust at the epicenter (makes center debris fall like heavy rocks).
+* **`tremorMinGravity` (Default: `1.0`)**: Gravity applied to dust at the edge of the blast (makes distant dust float down like mist).
+* **`tremorRoofMultiplier` (Default: `0.4`)**: Multiplier for the gravity applied to dust falling from the ceiling.
+* **`tremorFloorMultiplier` (Default: `0.2`)**: Multiplier for the gravity applied to dust kicked up from the floor.
+
 ---
 
 ### Navigation
