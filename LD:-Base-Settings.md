@@ -6,6 +6,7 @@ This page covers the fundamental visual, performance, and lighting values for Li
 
 These values dictate where dust is allowed to spawn, how thick it can get, and how it is optimized.
 
+* **`spawnMode` (Default: `FANCY`)**: FANCY or FAST, FANCY uses BFS to map caves and corners is more expensive compared to FAST which uses random sampling.
 * **`ambientRadius` (Default: `10`)**: How far away from the player (in blocks) dust will attempt to spawn.
 * **`ambientHardCapRadius` (Default: `12`)**: The absolute max distance dust can exist. Any dust pushed or blown past this line is instantly deleted.
 * **`ambientBlockCap` (Default: `12`)**: Max dust particles allowed per single block. Lower this if you are experiencing frame drops.
